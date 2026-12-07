@@ -1,0 +1,18 @@
+CONFIG = {
+    "data": "RadarJournal",
+    "model_id": "RadarJournal_AR_Target_Forecast",
+    "model_comment": "AR-target",
+    "features": "S",
+    "enc_in": 1,
+    "dec_in": 1,
+    "c_out": 1,
+    "target_idx": 0,
+    "factor": 3,
+    "ar_factor_dims": "608,288,256,160,96",
+    "train_epochs": 100,
+    "batch_size": 64,
+    "eval_batch_size": 64,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "lradj": "constant",
+}
